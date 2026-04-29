@@ -1,0 +1,10 @@
+# Personal data - never share
+agent/data/
+.claude/settings.local.json
+
+# OS junk
+.DS_Store
+.Rhistory
+
+# Archives
+*.zip
